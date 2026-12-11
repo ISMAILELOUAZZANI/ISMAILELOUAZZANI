@@ -37,8 +37,9 @@ Diplômé du **Master Big Data & Systèmes Intelligents (BDSI)** de l'Universit�
 
 Je conçois des solutions d'**IA Générative & Agentique** : je qualifie les cas d'usage, je prototype (POC) et j'industrialise des architectures fiables  RAG, LLMs, LangChain, Deep Learning, le tout conteneurisé (Docker) sur du stockage objet S3 (MinIO / lakeFS).
 
-### 🚀 Projets récents
+### 🚀 En ce moment & projets récents
 
+- 📰 **Sahafati24** *(en cours)*  collecte automatique de la presse marocaine et système RAG pour le journalisme numérique arabe
 - 🐟 **COREPÊCHE @ IRD** *(stage M2, avril – septembre 2026)*  plateforme d'identification benthique pour le suivi des pêcheries de Madagascar (CNN transfer learning, assistant RAG, versioning de données MinIO/lakeFS)
 - 🤖 **IA Agentique & Conformité**  agents LLM pour structurer des corpus réglementaires et automatiser la vérification (process mining)
 - 🌐 **IoT & temps réel**  prédiction de qualité de l'air, systèmes de contrôle intelligents (ESP32)
@@ -61,8 +62,9 @@ Graduated with a **Master's in Big Data & Intelligent Systems (BDSI)** from Sidi
 
 I build **Generative & Agentic AI** solutions: I scope use cases, prototype (POC) and industrialize reliable architectures  RAG, LLMs, LangChain, Deep Learning  fully containerized (Docker) on S3 object storage (MinIO / lakeFS).
 
-### 🚀 Recent work
+### 🚀 Now & recent work
 
+- 📰 **Sahafati24** *(in progress)*  automated collection of Moroccan news sites and a RAG system for Arabic digital journalism
 - 🐟 **COREPÊCHE @ IRD** *(M2 internship, April – September 2026)*  benthic identification platform for Madagascar fisheries monitoring (CNN transfer learning, RAG assistant, MinIO/lakeFS data versioning)
 - 🤖 **Agentic AI & Compliance**  LLM agents that structure regulatory corpora and automate conformity checks (process mining)
 - 🌐 **IoT & real-time**  air-quality prediction, intelligent control systems (ESP32)
