@@ -33,7 +33,7 @@
 
 ### 👨‍💻 À propos
 
-Diplômé du **Master Big Data & Systèmes Intelligents (BDSI)** de l'Université Sidi Mohamed Ben Abdellah – FSDM Fès (2026), après un **stage de fin d'études (M2) à l'IRD** (Institut de Recherche pour le Développement, UMR ENTROPIE, Marseille) d'avril à septembre 2026. **Disponible immédiatement** pour un doctorat, un CDI ou un CDD.
+Diplômé du **Master Big Data & Systèmes Intelligents (BDSI)** de l'Université Sidi Mohamed Ben Abdellah – FSDM Fès (2026), après un **stage de fin d'études (M2) à l'IRD** (Institut de Recherche pour le Développement, UMR ENTROPIE, Marseille) d'avril à septembre 2026, et d'un **stage R&D à distance au [CM6RI](https://cm6ri.ma/) · [Ardevaz Medical School](https://www.ardevazmedicalschool.ch/) (Suisse)** de mars à juillet 2026. **Disponible immédiatement** pour un doctorat, un CDI ou un CDD.
 
 Je conçois des solutions d'**IA Générative & Agentique** : je qualifie les cas d'usage, je prototype (POC) et j'industrialise des architectures fiables  RAG, LLMs, LangChain, Deep Learning, le tout conteneurisé (Docker) sur du stockage objet S3 (MinIO / lakeFS).
 
@@ -41,6 +41,7 @@ Je conçois des solutions d'**IA Générative & Agentique** : je qualifie les ca
 
 - 📰 **Sahafati24** *(en cours)*  collecte automatique de la presse marocaine et système RAG pour le journalisme numérique arabe
 - 🐟 **COREPÊCHE @ IRD** *(stage M2, avril – septembre 2026)*  plateforme d'identification benthique pour le suivi des pêcheries de Madagascar (CNN transfer learning, assistant RAG, versioning de données MinIO/lakeFS)
+- 🏥 **MOUDAR @ CM6RI · Ardevaz Medical School (Suisse)** *(stage R&D à distance, mars – juillet 2026)*  moteur d'analyse de la plateforme MOUDAR (CFIR 2.0, TRIPOD+AI) : audit des données, XGBoost validé par étude, API FastAPI, graphe de connaissances Neo4j ; co-auteur d'un manuscrit soumis à JMIR AI
 - 🤖 **IA Agentique & Conformité**  agents LLM pour structurer des corpus réglementaires et automatiser la vérification (process mining)
 - 🌐 **IoT & temps réel**  prédiction de qualité de l'air, systèmes de contrôle intelligents (ESP32)
 
@@ -58,7 +59,7 @@ Je conçois des solutions d'**IA Générative & Agentique** : je qualifie les ca
 
 ### 👨‍💻 About me
 
-Graduated with a **Master's in Big Data & Intelligent Systems (BDSI)** from Sidi Mohamed Ben Abdellah University – FSDM Fès (2026), after a **final-year Master's internship at IRD** (French National Research Institute for Sustainable Development, UMR ENTROPIE, Marseille) from April to September 2026. **Available now** for a PhD, a permanent or a fixed-term position.
+Graduated with a **Master's in Big Data & Intelligent Systems (BDSI)** from Sidi Mohamed Ben Abdellah University – FSDM Fès (2026), after a **final-year Master's internship at IRD** (French National Research Institute for Sustainable Development, UMR ENTROPIE, Marseille) from April to September 2026, and a **remote R&D internship at [CM6RI](https://cm6ri.ma/) · [Ardevaz Medical School](https://www.ardevazmedicalschool.ch/) (Switzerland)** from March to July 2026. **Available now** for a PhD, a permanent or a fixed-term position.
 
 I build **Generative & Agentic AI** solutions: I scope use cases, prototype (POC) and industrialize reliable architectures  RAG, LLMs, LangChain, Deep Learning  fully containerized (Docker) on S3 object storage (MinIO / lakeFS).
 
@@ -66,6 +67,7 @@ I build **Generative & Agentic AI** solutions: I scope use cases, prototype (POC
 
 - 📰 **Sahafati24** *(in progress)*  automated collection of Moroccan news sites and a RAG system for Arabic digital journalism
 - 🐟 **COREPÊCHE @ IRD** *(M2 internship, April – September 2026)*  benthic identification platform for Madagascar fisheries monitoring (CNN transfer learning, RAG assistant, MinIO/lakeFS data versioning)
+- 🏥 **MOUDAR @ CM6RI · Ardevaz Medical School (Switzerland)** *(remote R&D internship, March – July 2026)*  analytical engine of the MOUDAR platform (CFIR 2.0, TRIPOD+AI): data audit, study-grouped XGBoost validation, FastAPI API, Neo4j knowledge graph; co-author of a manuscript submitted to JMIR AI
 - 🤖 **Agentic AI & Compliance**  LLM agents that structure regulatory corpora and automate conformity checks (process mining)
 - 🌐 **IoT & real-time**  air-quality prediction, intelligent control systems (ESP32)
 
