@@ -160,7 +160,14 @@ I build **Generative & Agentic AI** solutions: I scope use cases, prototype (POC
 
 ## 🏅 Certifications
 
-`Oracle Data Platform Foundations` · `Oracle Cloud Infrastructure AI Foundations` · `AWS Cloud Essentials` · `MongoDB Atlas Vector Search (RAG)` · `Apache Spark  IBM`
+**17 certifications** — click a name to open its verifiable badge · [details on my portfolio](https://ismailelouazzani.cv/en/#certifications)
+
+| Domain | Certifications |
+|---|---|
+| **Data & AI Platforms** | [Claude Code — Partner Badge (Anthropic)](https://www.credly.com/badges/a6bb719c-a4d9-40c2-9e3b-4d4171114900/public_url) `2026` · [PyTorch & Deep Learning (LFS116)](https://www.credly.com/badges/16d712ce-0805-4749-a262-7c3e386768b3/public_url) `2026` · [Oracle Data Platform](https://catalog-education.oracle.com/pls/certview/sharebadge?id=A654B3AD06690AB2A526E4D544AA2354B3B67E1503F5F48168FE4647ADE0F267) `2025` · [Oracle AI Foundations](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B9350E14448F5EDD7B27EEF55F7B5DF62AD73FC25A8E3C5B7D7A30EBDD0EE028) `2025` · [AWS Cloud Essentials](https://www.credly.com/badges/a8174117-fe93-4617-9b60-d6ea8b5944a2/linked_in_profile) `2025` · [MongoDB for AI Apps](https://www.credly.com/badges/78658c97-c4c3-4ab3-ba40-b748fee2417e/linked_in_profile) `2025` |
+| **Big Data & Cloud** | [IBM Spark Level 1](https://www.credly.com/badges/fc2f4382-8d55-4bb7-aef0-4acb19f9f816/linked_in_profile) `2025` · [Apache Kafka](https://courses.cognitiveclass.ai/certificates/3fdc7f3faf954c00a36ca7943408e8d7) `2025` · [GraphX on Spark](https://courses.cognitiveclass.ai/certificates/bc6abf56c1e740018e18101299f1df60) `2025` · [Data Analysis with Python](https://courses.cognitiveclass.ai/certificates/7d7d95e0521f4cb7a738383a1f9d0e77) `2025` |
+| **Microsoft & Blockchain** | [Power Platform](https://www.credly.com/badges/05e8f93e-f0c8-4139-b04a-2d29d3fc9132/linked_in_profile) `2025` · [Copilot Studio](https://www.credly.com/badges/fd4c5054-75ef-4beb-89c6-5110df38c979/linked_in_profile) `2025` · [Cloud & DevOps](https://www.credly.com/badges/e4a4603a-d8eb-4786-bd2c-6c21f1669962/linked_in_profile) `2025` · [Blockchain Fundamentals](https://www.credly.com/badges/3a5a7a02-130d-4fe5-acfa-84e1707e913a/linked_in_profile) `2025` |
+| **MongoDB & RAG** | [Vector Search](https://learn.mongodb.com/c/mo_wpllnSEGU0XMX0RwzoQ) `2025` · [RAG Search](https://learn.mongodb.com/c/W127M5RuQcyc1Uq8c2a4dg) `2025` · [RAG with Bedrock](https://learn.mongodb.com/c/yPQ76JP3Q2iZKkwijMCjxA) `2025` |
 
 ---
 
